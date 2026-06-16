@@ -1,16 +1,16 @@
 import random
 
-# Génération du nombre aléatoire entre 1 et 100
 nombre_secret = random.randint(1, 100)
-print("J'ai choisi un nombre entre 1 et 100. À vous de deviner !")
+print("=========================================")
+print("=== BIENVENUE DANS GUESS THE NUMBER ===")
+print("=========================================")
 
-# Boucle principale du jeu
 while True:
-    essai = int(input("Entrez votre proposition : "))
+    essai = int(input("\nEntrez votre proposition : "))
     if essai < nombre_secret:
-        print("Trop petit !")
+        print("❌ Trop petit !")
     elif essai > nombre_secret:
-        print("Trop grand !")
+        print("❌ Trop grand !")
     else:
-        print("Bravo ! Vous avez trouvé.")
+        print("🎉 Bravo ! Vous avez trouvé le nombre secret.")
         break
