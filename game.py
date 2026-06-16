@@ -2,18 +2,19 @@ import random
 
 nombre_secret = random.randint(1, 100)
 tentatives = 0
+limite_essais = 10  # Limite fixée à 10
 
 print("=========================================")
 print("=== BIENVENUE DANS GUESS THE NUMBER ===")
 print("=========================================")
+print(f"Attention, vous avez un maximum de {limite_essais} essais !")
 
-while True:
-    # On entoure la saisie d'un bloc de sécurité
+while tentatives < limite_essais:
     try:
         essai = int(input("\nEntrez votre proposition : "))
     except ValueError:
         print("⚠️ Oups ! Veuillez entrer un nombre entier valide.")
-        continue  # Cela relance la boucle sans compter de tentative
+        continue
 
     tentatives += 1
 
