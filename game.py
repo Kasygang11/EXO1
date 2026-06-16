@@ -2,7 +2,7 @@ import random
 
 nombre_secret = random.randint(1, 100)
 tentatives = 0
-limite_essais = 10  # Limite fixée à 10
+limite_essais = 10
 
 print("=========================================")
 print("=== BIENVENUE DANS GUESS THE NUMBER ===")
@@ -25,3 +25,7 @@ while tentatives < limite_essais:
     else:
         print(f"🎉 Bravo ! Vous avez trouvé le nombre secret en {tentatives} tentatives.")
         break
+
+# Message si le joueur a épuisé ses chances sans trouver
+if tentatives >= limite_essais and essai != nombre_secret:
+    print(f"\n💀 Dommage ! Vous avez atteint la limite. Le nombre secret était {nombre_secret}.")
