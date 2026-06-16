@@ -34,3 +34,4 @@ if tentatives >= limite_essais and essai != nombre_secret:
     #dans branch2 premier commentaire
     #dans branch2 deuxième commentaire
     #dans branch2 troisième commentaire
+    #dans branch2  quatrièmecommentaire
