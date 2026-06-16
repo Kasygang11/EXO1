@@ -29,3 +29,6 @@ while tentatives < limite_essais:
 # Message si le joueur a épuisé ses chances sans trouver
 if tentatives >= limite_essais and essai != nombre_secret:
     print(f"\n💀 Dommage ! Vous avez atteint la limite. Le nombre secret était {nombre_secret}.")
+
+
+    #dans branch2 premier commentaire
